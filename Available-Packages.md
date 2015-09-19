@@ -1,3 +1,8 @@
+These packages have been:
+
+- stripped of server-side functionality
+- made compatible with React Native and NodeJS
+
 ### Major packages
 
 - [meteor-client](https://github.com/aleclarson/meteor-client) [required]
