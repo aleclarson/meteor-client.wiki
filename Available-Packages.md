@@ -1,37 +1,41 @@
 ### Major packages
 
-- [meteor-client@1.1.7](https://github.com/aleclarson/meteor-client) [required]
+- [meteor-client](https://github.com/aleclarson/meteor-client) [required]
 
-- [mongo@1.1.1](https://github.com/aleclarson/mongo)
+- [mongo](https://github.com/aleclarson/mongo)
 
-- [tracker@1.0.8](https://github.com/aleclarson/tracker)
+- [tracker](https://github.com/aleclarson/tracker)
 
-- [check@1.0.6](https://github.com/aleclarson/check)
+- [check](https://github.com/aleclarson/check)
 
 ### Minor packages
 
-- [ddp@1.2.0](https://github.com/aleclarson/ddp)
+- [ddp](https://github.com/aleclarson/ddp)
 
-- [minimongo@1.0.9](https://github.com/aleclarson/minimongo)
+- [minimongo](https://github.com/aleclarson/minimongo)
 
-- [json@1.0.4](https://github.com/aleclarson/json)
+- [reactive-var](https://github.com/aleclarson/reactive-var)
 
-- [ejson@1.0.7](https://github.com/aleclarson/ejson)
+- [reactive-dict](https://github.com/aleclarson/reactive-dict)
 
-- [geojson@1.0.4](https://github.com/aleclarson/geojson)
+- [json](https://github.com/aleclarson/json)
 
-- [random@1.0.4](https://github.com/aleclarson/random)
+- [ejson](https://github.com/aleclarson/ejson)
 
-- [mongo-id@1.0.0](https://github.com/aleclarson/mongo-id)
+- [geojson](https://github.com/aleclarson/geojson)
 
-- [reload@1.1.4](https://github.com/aleclarson/reload)
+- [random](https://github.com/aleclarson/random)
 
-- [retry@1.0.4](https://github.com/aleclarson/retry)
+- [mongo-id](https://github.com/aleclarson/mongo-id)
 
-- [diff-sequence@1.0.0](https://github.com/aleclarson/diff-sequence)
+- [reload](https://github.com/aleclarson/reload)
 
-- [id-map@1.0.4](https://github.com/aleclarson/id-map)
+- [retry](https://github.com/aleclarson/retry)
 
-- [ordered-dict@1.0.4](https://github.com/aleclarson/ordered-dict)
+- [diff-sequence](https://github.com/aleclarson/diff-sequence)
 
-- [underscore@1.5.2](https://github.com/aleclarson/underscore)
+- [id-map](https://github.com/aleclarson/id-map)
+
+- [ordered-dict](https://github.com/aleclarson/ordered-dict)
+
+- [underscore](https://github.com/aleclarson/underscore)
